@@ -89,6 +89,12 @@ or any participating team.
 ### APEX
 Your F1 Companion.
 
-**Ray. DEVS**
+Developed by **Ray. DEVS**
+
+</div>
+
+https://github.com/user-attachments/assets/d9805b7d-333f-4abd-b409-ac6c1818b0e0
+
+<div align="center">
 
 </div>
