@@ -7,6 +7,7 @@
 ![Android](https://img.shields.io/badge/Android-8.0+-3DDC84?style=for-the-badge&logo=android)
 ![Version](https://img.shields.io/badge/Version-2.2.1-E10600?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-GPL--3.0-black?style=for-the-badge)
+[![Download APK](https://img.shields.io/badge/Download_APK-v2.2.1-E10600?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Namankumar07/APEX/releases/download/v2.2.1/APEX_v2.2.1.apk)
 
 **Every race. Every driver. Every era.**
 
