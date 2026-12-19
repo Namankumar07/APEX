@@ -1,0 +1,19 @@
+<resources>
+<style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:fontFamily">sans</item>
+    <item name="android:windowBackground">#111111</item>
+    <item name="android:colorAccent">#FF351E</item>
+    <item name="android:alertDialogTheme">@style/ApexDialogTheme</item>
+    <item name="android:statusBarColor">#111111</item>
+    <item name="android:navigationBarColor">#111111</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowLightNavigationBar">false</item>
+</style>
+<style name="ApexDialogTheme" parent="android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#FF351E</item>
+    <item name="android:windowBackground">@drawable/dialog_surface</item>
+    <item name="android:colorBackground">#1C1B1A</item>
+    <item name="android:textColorPrimary">#F7F6F2</item>
+    <item name="android:textColorSecondary">#B0ADAB</item>
+</style>
+</resources>
