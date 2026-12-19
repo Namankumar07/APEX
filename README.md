@@ -56,8 +56,11 @@ Developed by **Ray. DEVS**
 
 ## Project Status
 
-APEX is currently under active development.
-The public beta release is being prepared.
+APEX v2.2.1 is officially released.
+No further updates are currently planned.
+
+The public source preview excludes certain bundled
+media included in the distributed APK..
 
 ## Technology
 
